@@ -1,5 +1,3 @@
-# Scanning directly from an ODK form
-
 The following outlines how to design an ODK form to scan fingerprints using cims-prints.
 
 ## Background
