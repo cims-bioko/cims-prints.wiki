@@ -4,7 +4,7 @@ The following describes the format of the fingerprint templates returned from th
 
 ## General
 
-If [[using the scanning activity directly from an ODK form]], fingerprint scans are returned as hex-encoded strings containing extracted fingerprint templates rather than the scanned fingerprint imagery. The extracted templates are ISO 19794-2 template format. They are hex-encoded so they can safely be embedded in an ODK or CommCare form without further encoding or escaping. 
+If [[scanning directly from an ODK form]], fingerprint scans are returned as hex-encoded strings containing extracted fingerprint templates rather than the scanned fingerprint imagery. The extracted templates are ISO 19794-2 template format. They are hex-encoded so they can safely be embedded in an ODK or CommCare form without further encoding or escaping. 
 
 ## Details
 
