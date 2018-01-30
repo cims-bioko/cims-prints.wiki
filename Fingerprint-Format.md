@@ -1,5 +1,3 @@
-# Fingerprint format
-
 The following describes the format of the fingerprint templates returned from the scanning activity. This may prove  useful for inter-operating with other fingerprint identification systems.
 
 ## General
